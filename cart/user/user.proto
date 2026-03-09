@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package user;
+option go_package="./user";
+
+message VideoAddRequest {
+  string title = 1; // 标题
+  string content = 2;  // 内容
+  string 
+
+}
+
+message VideoAddResponse {
+  string pong = 1;
+}
+
+service User {
+  rpc VideoAdd(VideoAddRequest) returns(VideoAddResponse);
+}
